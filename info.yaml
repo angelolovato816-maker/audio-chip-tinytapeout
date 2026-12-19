@@ -5,7 +5,7 @@ project:
   description: "Three-voice programmable audio synthesizer with serial register writes and 16-bit sample output."
   language: "Verilog"
   clock_hz: 49152000
-  tiles: "8x2"
+  tiles: "8x4"
   top_module: "tt_um_audio_chip"
   source_files:
     - "audio_chip.v"
